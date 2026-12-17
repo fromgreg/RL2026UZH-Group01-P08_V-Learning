@@ -83,3 +83,29 @@ def tightness(T=4000, Hs=(1, 2, 3, 5, 10, 20)):
 
 if __name__ == "__main__":
     tightness()
+
+
+def general_lambda(T=4000, lams=(1, 2, 7, 25)):
+    """Appendix A.5: for alpha_t = (lam+1)/(lam+t), the proofs of Lemma 10 hold with H replaced by lam:
+    sum_i (alpha_t^i)^2 <= 2 lam / t, max_i alpha_t^i <= 2 lam / t, sum_{t>=i} alpha_t^i <= 1 + 1/lam,
+    and t^-p <= sum_i alpha_t^i / i^p <= 2 t^-p for p in {1/2, 1}."""
+    eps, ok = 1e-12, True
+    for lam in lams:
+        alpha = np.r_[0.0, (lam + 1) / (lam + np.arange(1, T + 1))]
+        W = weight_matrix(alpha, T)
+        for t in range(1, T + 1):
+            a, i = W[t, 1:t + 1], np.arange(1, t + 1)
+            c = [a.max() <= 2 * lam / t + eps, (a ** 2).sum() <= 2 * lam / t + eps]
+            c += [t ** -p - eps <= (a / i ** p).sum() <= 2 * t ** -p + eps for p in (0.5, 1.0)]
+            if not all(c):
+                ok = False
+                print(f"FAIL lam={lam} t={t} {c}")
+                break
+        col = max(W[i0:, i0].sum() for i0 in (1, 5, 50))
+        ok &= col <= 1 + 1 / lam + eps
+        print(f"lam={lam:2d}: max_i sum_t alpha_t^i = {col:.4f} (1+1/lam = {1 + 1 / lam:.4f})")
+    print("General learning rate (lam in", lams, "): all bounds hold:", ok)
+
+
+if __name__ == "__main__":
+    general_lambda()

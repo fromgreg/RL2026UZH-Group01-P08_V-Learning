@@ -9,7 +9,7 @@ Paper: Jin, Liu, Wang, Yu, *V-Learning: A Simple, Efficient, Decentralized Algor
 
 | File | Checks | Paper | Report |
 |---|---|---|---|
-| `checks/verify_lemma10.py` | the three weight bounds of Lemma 10 and the identity of Lemma 11, exactly, for H ≤ 20, t ≤ 4000; tightness of the constants | App. A.2, Lemmas 10-11 | Section 4.1.1, Appendix A |
+| `checks/verify_lemma10.py` | the three weight bounds of Lemma 10 and the identity of Lemma 11, exactly, for H ≤ 20, t ≤ 4000; tightness of the constants; the same bounds for the learning rate (λ+1)/(λ+t), λ ∈ {1, 2, 7, 25} | App. A.2, Lemmas 10-11 | Section 4.1.1, Appendix A |
 | `checks/lemma10_figure.py` | learning-rate figure (`figures/learning_rate_figure.png`) | | Appendix A |
 | `checks/check_lemma12_identity.py` | the identity behind Lemma 12 on 2000 random instances; it fails with shared randomness | App. B, Lemma 12 | Section 4.1.2, Appendix B |
 | `cor19_check.ipynb` | six terms of Theorem 20 against the bound claimed in Corollary 19 (`figures/cor19_check.pdf`) | App. F, pp. 30-31 | Section 4.2, Appendix B |
