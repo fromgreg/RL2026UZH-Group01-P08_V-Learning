@@ -69,14 +69,14 @@ SETTINGS += [(f"E3 H={h}", 2, h, S, A, 10 ** 5) for h in (2, 3, 4, 5)]
 SETTINGS += [(f"E4 m={m}", m, H, S, 2, 3 * 10 ** 5) for m in (2, 3, 4, 5)]
 SETTINGS += [(f"E4 A={a}", 2, H, S, a, 3 * 10 ** 5) for a in (3, 4)]
 SETTINGS += [("E5", 2, 4, 2, 3, 10 ** 6)]
-T_GRID = np.unique(np.round(np.logspace(0, 5, 26)).astype(int))           # t = 1, ..., 1e5
+T_GRID = np.unique(np.round(np.logspace(0, 6, 31)).astype(int))           # t = 1, ..., 1e6 (largest K)
 worst = 0.0
 for name, m_, h_, s_, a_, k_ in SETTINGS:
     delta = DELTA / (m_ * h_ * s_ * a_ * k_)
     ratio = max(thm20_terms(h_, a_, t, delta).sum() / xi_claimed(h_, a_, t, delta) for t in T_GRID)
     worst = max(worst, ratio)
     lines.append(f"Corollary 19, {name:7s} (H={h_}, B={a_}, delta'={delta:.1e}): six terms of Theorem 20 / xi <= "
-                 f"{ratio:.3f} (26 values of t from 1 to 1e5)")
+                 f"{ratio:.3f} (31 values of t from 1 to 1e6)")
 lines.append(f"Corollary 19, all simulated settings: six terms of Theorem 20 / xi <= {worst:.3f}")
 
 open(os.path.join(OUT, "report_numbers.txt"), "w").write("\n".join(lines) + "\n")
