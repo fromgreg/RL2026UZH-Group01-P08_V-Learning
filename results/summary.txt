@@ -1,0 +1,40 @@
+E1 c=15.14: gap at K=1e4,1e5,1e6 = 0.251, 0.135, 0.103; slope on [1e4,1e6] = -0.28 +- 0.18 (10 games); max relative gap between upper and lower bound = 0.226
+    slope on [1e5,1e6] = -0.25 +- 0.26
+E1 c=0.30: gap at K=1e4,1e5,1e6 = 0.253, 0.120, 0.043; slope on [1e4,1e6] = -0.39 +- 0.05 (10 games); max relative gap between upper and lower bound = 0.128
+    slope on [1e5,1e6] = -0.44 +- 0.06
+E2 c=0: gap=0.126 cert=0.0002 optimism violated=99.5% pessimism violated=57.7% gap<=cert in 0% of games
+E2 c=0.01: gap=0.127 cert=0.0226 optimism violated=98.8% pessimism violated=6.9% gap<=cert in 0% of games
+E2 c=0.03: gap=0.125 cert=0.0674 optimism violated=96.2% pessimism violated=0.1% gap<=cert in 0% of games
+E2 c=0.1: gap=0.126 cert=0.2207 optimism violated=70.3% pessimism violated=0.0% gap<=cert in 100% of games
+E2 c=0.3: gap=0.125 cert=0.6300 optimism violated=0.0% pessimism violated=0.0% gap<=cert in 100% of games
+E2 c=1: gap=0.127 cert=1.6979 optimism violated=0.0% pessimism violated=0.0% gap<=cert in 100% of games
+E2 c=3: gap=0.140 cert=2.7504 optimism violated=0.0% pessimism violated=0.0% gap<=cert in 100% of games
+E2 c=15.1: gap=0.142 cert=3.0000 optimism violated=0.0% pessimism violated=0.0% gap<=cert in 100% of games
+E5 c=0: gap at K=1e4,1e5,1e6 = 0.662, 0.462, 0.159; on track at the end (last 1e4 episodes) = 0.95
+E5 c=0.3: gap at K=1e4,1e5,1e6 = 0.661, 0.463, 0.171; on track at the end (last 1e4 episodes) = 0.94
+E5 c=1: gap at K=1e4,1e5,1e6 = 0.695, 0.562, 0.234; on track at the end (last 1e4 episodes) = 0.91
+E5 c=3: gap at K=1e4,1e5,1e6 = 0.695, 0.674, 0.397; on track at the end (last 1e4 episodes) = 0.78
+E5 c=15.1: gap at K=1e4,1e5,1e6 = 0.695, 0.674, 0.648; on track at the end (last 1e4 episodes) = 0.17
+E4 m=2 A=2 (joint actions 4): gap at K=3e5 = 0.074 +- 0.005; uniform-policy gap = 0.396
+E4 m=3 A=2 (joint actions 8): gap at K=3e5 = 0.082 +- 0.005; uniform-policy gap = 0.397
+E4 m=4 A=2 (joint actions 16): gap at K=3e5 = 0.086 +- 0.005; uniform-policy gap = 0.585
+E4 m=5 A=2 (joint actions 32): gap at K=3e5 = 0.083 +- 0.003; uniform-policy gap = 0.399
+E4 m=2 A=2 (joint actions 4): gap at K=3e5 = 0.074 +- 0.005; uniform-policy gap = 0.396
+E4 m=2 A=3 (joint actions 9): gap at K=3e5 = 0.141 +- 0.005; uniform-policy gap = 0.479
+E4 m=2 A=4 (joint actions 16): gap at K=3e5 = 0.176 +- 0.006; uniform-policy gap = 0.428
+E3 lambda=$1/t$ ($\lambda=0$) H=2: gap/uniform=0.205 cert=0.433 (cert/H=0.216) optimism violated=0.0%
+E3 lambda=$1/t$ ($\lambda=0$) H=3: gap/uniform=0.355 cert=1.426 (cert/H=0.475) optimism violated=0.0%
+E3 lambda=$1/t$ ($\lambda=0$) H=4: gap/uniform=0.435 cert=2.758 (cert/H=0.689) optimism violated=0.0%
+E3 lambda=$1/t$ ($\lambda=0$) H=5: gap/uniform=0.571 cert=4.072 (cert/H=0.814) optimism violated=0.0%
+E3 lambda=$\lambda=1$ H=2: gap/uniform=0.169 cert=0.251 (cert/H=0.126) optimism violated=0.0%
+E3 lambda=$\lambda=1$ H=3: gap/uniform=0.291 cert=0.851 (cert/H=0.284) optimism violated=0.0%
+E3 lambda=$\lambda=1$ H=4: gap/uniform=0.406 cert=1.874 (cert/H=0.469) optimism violated=0.0%
+E3 lambda=$\lambda=1$ H=5: gap/uniform=0.486 cert=3.204 (cert/H=0.641) optimism violated=0.0%
+E3 lambda=$\lambda=H$ (paper) H=2: gap/uniform=0.179 cert=0.214 (cert/H=0.107) optimism violated=0.8%
+E3 lambda=$\lambda=H$ (paper) H=3: gap/uniform=0.325 cert=0.636 (cert/H=0.212) optimism violated=0.0%
+E3 lambda=$\lambda=H$ (paper) H=4: gap/uniform=0.447 cert=1.309 (cert/H=0.327) optimism violated=0.1%
+E3 lambda=$\lambda=H$ (paper) H=5: gap/uniform=0.520 cert=2.235 (cert/H=0.447) optimism violated=0.0%
+E3 lambda=$\lambda=4H$ (optimism fails) H=2: gap/uniform=0.341 cert=0.178 (cert/H=0.089) optimism violated=61.7%
+E3 lambda=$\lambda=4H$ (optimism fails) H=3: gap/uniform=0.539 cert=0.529 (cert/H=0.176) optimism violated=26.3%
+E3 lambda=$\lambda=4H$ (optimism fails) H=4: gap/uniform=0.665 cert=1.101 (cert/H=0.275) optimism violated=13.7%
+E3 lambda=$\lambda=4H$ (optimism fails) H=5: gap/uniform=0.741 cert=1.904 (cert/H=0.381) optimism violated=5.0%

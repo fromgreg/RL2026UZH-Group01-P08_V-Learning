@@ -2,3 +2,6 @@
 __pycache__/
 .venv/
 .DS_Store
+
+# compiled C core
+vlearning/_core.so

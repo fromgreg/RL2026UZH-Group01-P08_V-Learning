@@ -1,0 +1,21 @@
+uniform play, random games of E1 (m=2, 10 games): gap = 0.389
+uniform play, combination lock of E5 (4 games): gap = 0.708
+uniform play, m=2, A=2 (6 games): gap = 0.399 with fully random rewards, 0.396 with ring rewards
+uniform play, m=3, A=2 (6 games): gap = 0.325 with fully random rewards, 0.397 with ring rewards
+uniform play, m=4, A=2 (6 games): gap = 0.231 with fully random rewards, 0.585 with ring rewards
+uniform play, m=5, A=2 (6 games): gap = 0.175 with fully random rewards, 0.399 with ring rewards
+c=15.14, K=1e6, first game of E1: iota = 19.70, first bonus = 494, V at its cap in 99.7% of all (episode, player, step, state)
+Corollary 19, E1      (H=3, B=2, delta'=2.8e-09): six terms of Theorem 20 / xi <= 0.881 (26 values of t from 1 to 1e5)
+Corollary 19, E2      (H=3, B=2, delta'=2.8e-08): six terms of Theorem 20 / xi <= 0.842 (26 values of t from 1 to 1e5)
+Corollary 19, E3 H=2  (H=2, B=2, delta'=4.2e-08): six terms of Theorem 20 / xi <= 0.933 (26 values of t from 1 to 1e5)
+Corollary 19, E3 H=3  (H=3, B=2, delta'=2.8e-08): six terms of Theorem 20 / xi <= 0.842 (26 values of t from 1 to 1e5)
+Corollary 19, E3 H=4  (H=4, B=2, delta'=2.1e-08): six terms of Theorem 20 / xi <= 0.796 (26 values of t from 1 to 1e5)
+Corollary 19, E3 H=5  (H=5, B=2, delta'=1.7e-08): six terms of Theorem 20 / xi <= 0.770 (26 values of t from 1 to 1e5)
+Corollary 19, E4 m=2  (H=3, B=2, delta'=9.3e-09): six terms of Theorem 20 / xi <= 0.861 (26 values of t from 1 to 1e5)
+Corollary 19, E4 m=3  (H=3, B=2, delta'=6.2e-09): six terms of Theorem 20 / xi <= 0.868 (26 values of t from 1 to 1e5)
+Corollary 19, E4 m=4  (H=3, B=2, delta'=4.6e-09): six terms of Theorem 20 / xi <= 0.873 (26 values of t from 1 to 1e5)
+Corollary 19, E4 m=5  (H=3, B=2, delta'=3.7e-09): six terms of Theorem 20 / xi <= 0.876 (26 values of t from 1 to 1e5)
+Corollary 19, E4 A=3  (H=3, B=3, delta'=6.2e-09): six terms of Theorem 20 / xi <= 0.723 (26 values of t from 1 to 1e5)
+Corollary 19, E4 A=4  (H=3, B=4, delta'=4.6e-09): six terms of Theorem 20 / xi <= 0.664 (26 values of t from 1 to 1e5)
+Corollary 19, E5      (H=4, B=3, delta'=2.1e-09): six terms of Theorem 20 / xi <= 0.694 (26 values of t from 1 to 1e5)
+Corollary 19, all simulated settings: six terms of Theorem 20 / xi <= 0.933
